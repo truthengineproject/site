@@ -1,0 +1,4 @@
+index.json is derived from FLoRA and FReD (FORRT), both licensed CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/). Changes and attribution: see methods.html#data.
+88 FLoRA records originate from SCORE (Center for Open Science; https://doi.org/10.17605/OSF.IO/DTZX4, CC0 1.0).
+Statuses and credences are the Truth Engine's own (CC BY 4.0). Neither FORRT, COS nor the database authors endorse them.
