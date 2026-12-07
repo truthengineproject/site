@@ -17,7 +17,7 @@ h1{font-size:1.9rem;line-height:1.25;margin:.4em 0}h2{font-size:1.25rem;margin:1
 .search input{flex:1;padding:10px 12px;font-size:1rem;border:1px solid #9aa3b2;border-radius:8px;background:#fff}
 button{font:inherit;padding:10px 16px;border-radius:8px;border:1px solid var(--navy);background:var(--navy);color:#fff;cursor:pointer}
 .choices{display:flex;flex-wrap:wrap;gap:8px}.choice{background:var(--card);color:var(--ink);border:1px solid var(--line)}
-.choice[aria-pressed=true]{border:2px solid var(--navy);background:#fff6e5}.choice[aria-pressed=true]::before{content:'¹3  '}
+.choice[aria-pressed=true]{border:2px solid var(--navy);background:#fff6e5}.choice[aria-pressed=true]::before{content:'\2713\00a0'}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
 .card{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;color:var(--ink);text-decoration:none}
 .card:hover{border-color:var(--navy)}.card.soon{border-style:dashed}.card p{margin:.3em 0 0;color:var(--muted);font-size:.92rem}
