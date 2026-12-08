@@ -1,9 +1,25 @@
 {
- "version": "site-stage1/0.2",
- "store_sha256": "ba9e280b44b35e668ba7e5574ccab9d19fab9b52dff895d4cfcc266bdafbf9cc",
- "renderer_sha256": "ec6f9507fd1bec4ba41a98a1bdb6db60e193b1c6bee9b7112b38ee5fcf791bfe",
+ "version": "site-stage1/0.3.1",
+ "store_sha256": "ff22029a00e09e26809ad30dbedfaf20aa0a368329335bc3eed4302aaeef3f49",
+ "renderer_sha256": "3668821210333bf6198e1c5a9b672f6d0a39b3e1192eb3a9a2fc3f10c16577ea",
  "titles_sha256": "0c22e1d73fd23af0de273d8e30baa64f69efaf65013daeaf4ba594e863407320",
  "counter": "https://truthengine-count.truthengine.workers.dev",
- "builder_sha256": "bdde402993212d70d1c666bc6775d5026dbec5d23d90666e7a297e364549af07",
- "pages": 2934
+ "builder_sha256": "b2a67203311c97b0ca4561eb4d6de994a02eff937768780e2e8b55f996ab8b12",
+ "pages": 2934,
+ "renderer_files": {
+  "answer.py": "3668821210333bf6198e1c5a9b672f6d0a39b3e1192eb3a9a2fc3f10c16577ea",
+  "rr1_display.py": "41b3b75c49f22170907fb1a6c1db1d4bfce3f844e1565b4276c18f4c208c2b0e",
+  "claim_version.py": "c97aaa0536b31627fd130d0b9ff9a64d845730cfce9645bd53671d54eecf8200",
+  "wording_check.py": "f22b83fb173e994c335d06cbd8d8da204fa96625d68cc60fabc4796b7a09cd09",
+  "patterns_v2.json": "684351659287f7a6dccac0a10ca12690c74d0dca4fa3069c1e8805b88ec087a5",
+  "title_overrides.json": "0c22e1d73fd23af0de273d8e30baa64f69efaf65013daeaf4ba594e863407320",
+  "wording_allow_v1.json": "e4cedc6491c80c345e4fe271bca145afb3c98ad487d441df89eeea5a329f8e8a"
+ },
+ "wording_patterns_sha256": "684351659287f7a6dccac0a10ca12690c74d0dca4fa3069c1e8805b88ec087a5",
+ "findings_shown": [],
+ "findings_omitted": [],
+ "findings_first_shown": [],
+ "first_build": true,
+ "renderer_files_sha256": "26309e3b30a4cbbf69c764b8872f3af937f7d621220a60fed7d241c7e3ea4c53",
+ "flagged_works_scanned": 0
 }
